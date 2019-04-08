@@ -1,13 +1,13 @@
 # Moderated MixGuess Guide
 
 **Overview**
-MixGuess allows a Mixer streamer and/or moderators to run a guessing game on top of a stream.  Players guess on events in the stream, earn stars, and compete on a leaderboard.
+MixGuess allows a Mixer streamer and/or moderators to run a **guessing game** on top of a stream.  Players guess on events in the stream, earn stars, and compete on a leaderboard.
 
 Moderators can create, edit, and resolve custom “offers” which players guess on.
 
 Moderators determine when/how to resolve offers, decide when a round starts/ends, and can gift stars to players whenever they like.
 
-Please read the Quick Start Guide for setting up MixGuess the first time.
+Please read the **Quick Start Guide** for setting up MixGuess the first time.
 
 # **The Basics**
 
@@ -21,7 +21,7 @@ Streamer Only?
 If the streamer will be managing the guessing game, with no mod help, we recommend starting with just a few simple offers and seeing what you can handle while you play.
 
 **Creating Offers**
-Click on one of the green slots on the left to create/edit an offer.  Fill in details as desired.  Watch the preview pane on the left which shows exactly how the offer will appear to players.
+Click on one of the **green slots** on the left to create/edit an offer.  Fill in details as desired.  Watch the **preview** pane on the left which shows exactly how the offer will appear to players.
 
 You can ignore the Preset and Category pulldown menus for now, or refer to Presets section below.
 
