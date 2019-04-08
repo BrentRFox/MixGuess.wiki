@@ -1,6 +1,6 @@
 **Instructions on how to use Mixer's new guessing Game**
 
-The Basics:
+How to Play:
 
 Make guesses of offers appearing to the left by moving your mouse over them and selecting Yes or No.
 
